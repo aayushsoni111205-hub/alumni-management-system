@@ -1,0 +1,117 @@
+[
+  {
+    "_id": {
+      "$oid": "660000000000000000000501"
+    },
+    "title": "Alumni Reunion 2026",
+    "description": "Annual reunion for alumni and students to network, reconnect, and share career journeys.",
+    "date": {
+      "$date": "2026-04-20T11:00:00.000Z"
+    },
+    "location": "Main Auditorium",
+    "category": "Networking",
+    "capacity": 250,
+    "audience": "all",
+    "createdBy": {
+      "$oid": "660000000000000000000101"
+    },
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000502"
+    },
+    "title": "Career Guidance Session",
+    "description": "Industry alumni share placement tips, resume advice, and interview preparation strategies.",
+    "date": {
+      "$date": "2026-04-10T09:30:00.000Z"
+    },
+    "location": "Seminar Hall A",
+    "category": "Career",
+    "capacity": 180,
+    "audience": "student",
+    "createdBy": {
+      "$oid": "660000000000000000000101"
+    },
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000503"
+    },
+    "title": "Startup Founder Meetup",
+    "description": "Alumni founders discuss product building, funding, and early hiring lessons.",
+    "date": {
+      "$date": "2026-05-02T12:00:00.000Z"
+    },
+    "location": "Innovation Lab",
+    "category": "Entrepreneurship",
+    "capacity": 100,
+    "audience": "alumni",
+    "createdBy": {
+      "$oid": "660000000000000000000101"
+    },
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000504"
+    },
+    "title": "Mentorship Breakfast",
+    "description": "Small-group breakfast session for direct conversations between students and alumni mentors.",
+    "date": {
+      "$date": "2026-04-05T04:30:00.000Z"
+    },
+    "location": "Campus Cafe",
+    "category": "Mentorship",
+    "capacity": 80,
+    "audience": "all",
+    "createdBy": {
+      "$oid": "660000000000000000000101"
+    },
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000505"
+    },
+    "title": "Tech Talk on Cloud and AI",
+    "description": "A practical session on modern cloud engineering, ML deployment, and career paths in applied AI.",
+    "date": {
+      "$date": "2026-04-28T08:00:00.000Z"
+    },
+    "location": "Conference Room B",
+    "category": "Technology",
+    "capacity": 160,
+    "audience": "all",
+    "createdBy": {
+      "$oid": "660000000000000000000101"
+    },
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  }
+]

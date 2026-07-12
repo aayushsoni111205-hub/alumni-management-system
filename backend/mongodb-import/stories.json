@@ -1,0 +1,257 @@
+[
+  {
+    "_id": {
+      "$oid": "660000000000000000000401"
+    },
+    "userId": {
+      "$oid": "660000000000000000000101"
+    },
+    "title": "From Campus Projects to Senior Engineering",
+    "excerpt": "Small college projects became the foundation for scalable product work.",
+    "content": "I started with small React and Node projects during college and kept shipping consistently. That habit helped me grow into a senior software engineering role where system design and clean architecture matter every day.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000402"
+    },
+    "userId": {
+      "$oid": "660000000000000000000102"
+    },
+    "title": "Why Marketing Needs Strong Fundamentals",
+    "excerpt": "Creative campaigns work best when backed by research and clear positioning.",
+    "content": "My marketing journey taught me that storytelling works when you deeply understand customer behavior. Students should build communication, analytics, and presentation skills together rather than in isolation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000403"
+    },
+    "userId": {
+      "$oid": "660000000000000000000103"
+    },
+    "title": "How DevOps Changed My Career",
+    "excerpt": "Automation and cloud basics opened doors to modern engineering teams.",
+    "content": "Once I learned containers, cloud infrastructure, and CI/CD practices, my career path shifted quickly. DevOps rewards engineers who enjoy both problem solving and operational discipline.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000404"
+    },
+    "userId": {
+      "$oid": "660000000000000000000104"
+    },
+    "title": "Lessons from the Factory Floor",
+    "excerpt": "Operational excellence is built through observation, discipline, and teamwork.",
+    "content": "Mechanical and operations careers are deeply practical. The best growth I saw came from asking how systems fail, how teams communicate, and where process improvements can save time and cost.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000405"
+    },
+    "userId": {
+      "$oid": "660000000000000000000105"
+    },
+    "title": "Embedded Systems Requires Patience",
+    "excerpt": "Hardware debugging taught me patience and strong fundamentals.",
+    "content": "Unlike software-only work, hardware brings timing issues, electrical constraints, and long validation cycles. Students who enjoy embedded systems should practice debugging calmly and documenting every test result.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000406"
+    },
+    "userId": {
+      "$oid": "660000000000000000000106"
+    },
+    "title": "APIs Opened the Backend World for Me",
+    "excerpt": "Building useful APIs was the quickest way to become confident in backend development.",
+    "content": "I grew by building authentication, payment, and reporting APIs. Students should focus on data modeling, validation, and clear error handling if they want to get strong in backend engineering.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000407"
+    },
+    "userId": {
+      "$oid": "660000000000000000000107"
+    },
+    "title": "People Skills Shape Careers",
+    "excerpt": "Communication and empathy matter as much as technical excellence in many roles.",
+    "content": "As an HR partner, I see students underestimate communication and clarity. The candidates who grow fastest usually combine skill, curiosity, and respectful collaboration.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000408"
+    },
+    "userId": {
+      "$oid": "660000000000000000000108"
+    },
+    "title": "Data Becomes Useful When It Tells a Story",
+    "excerpt": "Dashboards are only valuable when they drive better decisions.",
+    "content": "I learned that great analytics work is not just about SQL or Python. The impact comes when you can explain patterns clearly and help teams act on the insights.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000409"
+    },
+    "userId": {
+      "$oid": "660000000000000000000109"
+    },
+    "title": "Civil Engineering in Modern Cities",
+    "excerpt": "Infrastructure work becomes more exciting when sustainability is part of the plan.",
+    "content": "Project engineering is a balance of execution, safety, and long-term planning. Smart infrastructure projects taught me how design decisions shape real communities.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000000040a"
+    },
+    "userId": {
+      "$oid": "66000000000000000000010a"
+    },
+    "title": "Cybersecurity Rewards Curiosity",
+    "excerpt": "Strong security careers begin with understanding systems, not just tools.",
+    "content": "The best security analysts stay curious about how applications, networks, and people interact. Students should learn basics deeply and treat security as a mindset, not a checklist.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000000040b"
+    },
+    "userId": {
+      "$oid": "66000000000000000000010b"
+    },
+    "title": "My Transition into Machine Learning",
+    "excerpt": "ML became easier once I understood the engineering around models.",
+    "content": "Learning machine learning was only part of the story. Real growth came when I learned data pipelines, deployment, and monitoring, because production ML is as much engineering as it is modeling.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000000040c"
+    },
+    "userId": {
+      "$oid": "66000000000000000000010c"
+    },
+    "title": "Finance Careers Need Discipline",
+    "excerpt": "Consistency, accuracy, and communication make finance work sustainable.",
+    "content": "A lot of finance success comes from disciplined habits and attention to detail. Students who build strong spreadsheet, reporting, and communication skills can create a great foundation for growth.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000000040d"
+    },
+    "userId": {
+      "$oid": "66000000000000000000010d"
+    },
+    "title": "Research Trains You to Think Clearly",
+    "excerpt": "Scientific work sharpened my ability to ask better questions.",
+    "content": "Research is a powerful training ground because it forces you to define the problem carefully before solving it. That clarity has helped me in every role I have taken since graduation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000000040e"
+    },
+    "userId": {
+      "$oid": "66000000000000000000010e"
+    },
+    "title": "Electrical Design Taught Me Precision",
+    "excerpt": "Precise validation and testing made me a better engineer overall.",
+    "content": "Electrical systems do not leave much room for guesswork. Careful validation, simulation, and test design taught me engineering discipline that students can apply in any domain.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000000040f"
+    },
+    "userId": {
+      "$oid": "66000000000000000000010f"
+    },
+    "title": "Leadership Starts Before the Manager Title",
+    "excerpt": "You can practice leadership early by helping teams move with clarity.",
+    "content": "Long before I became an engineering manager, I learned to document decisions, unblock teammates, and communicate clearly. Students can start building those habits from their very first projects.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  }
+]

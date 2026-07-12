@@ -1,0 +1,6002 @@
+[
+  {
+    "_id": {
+      "$oid": "660000000000000000002001"
+    },
+    "userId": {
+      "$oid": "660000000000000000000001"
+    },
+    "studentId": "STU2001",
+    "phone": "+91 9100000001",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002002"
+    },
+    "userId": {
+      "$oid": "660000000000000000000002"
+    },
+    "studentId": "STU2002",
+    "phone": "+91 9100000002",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002003"
+    },
+    "userId": {
+      "$oid": "660000000000000000000003"
+    },
+    "studentId": "STU2003",
+    "phone": "+91 9100000003",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002004"
+    },
+    "userId": {
+      "$oid": "660000000000000000000004"
+    },
+    "studentId": "STU2004",
+    "phone": "+91 9100000004",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002005"
+    },
+    "userId": {
+      "$oid": "660000000000000000000005"
+    },
+    "studentId": "STU2005",
+    "phone": "+91 9100000005",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002006"
+    },
+    "userId": {
+      "$oid": "660000000000000000000006"
+    },
+    "studentId": "STU2006",
+    "phone": "+91 9100000006",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002007"
+    },
+    "userId": {
+      "$oid": "660000000000000000000007"
+    },
+    "studentId": "STU2007",
+    "phone": "+91 9100000007",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002008"
+    },
+    "userId": {
+      "$oid": "660000000000000000000008"
+    },
+    "studentId": "STU2008",
+    "phone": "+91 9100000008",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002009"
+    },
+    "userId": {
+      "$oid": "660000000000000000000009"
+    },
+    "studentId": "STU2009",
+    "phone": "+91 9100000009",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002010"
+    },
+    "userId": {
+      "$oid": "660000000000000000000010"
+    },
+    "studentId": "STU2010",
+    "phone": "+91 9100000010",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002011"
+    },
+    "userId": {
+      "$oid": "660000000000000000000011"
+    },
+    "studentId": "STU2011",
+    "phone": "+91 9100000011",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002012"
+    },
+    "userId": {
+      "$oid": "660000000000000000000012"
+    },
+    "studentId": "STU2012",
+    "phone": "+91 9100000012",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002013"
+    },
+    "userId": {
+      "$oid": "660000000000000000000013"
+    },
+    "studentId": "STU2013",
+    "phone": "+91 9100000013",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002014"
+    },
+    "userId": {
+      "$oid": "660000000000000000000014"
+    },
+    "studentId": "STU2014",
+    "phone": "+91 9100000014",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002015"
+    },
+    "userId": {
+      "$oid": "660000000000000000000015"
+    },
+    "studentId": "STU2015",
+    "phone": "+91 9100000015",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002016"
+    },
+    "userId": {
+      "$oid": "660000000000000000000016"
+    },
+    "studentId": "STU2016",
+    "phone": "+91 9100000016",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002017"
+    },
+    "userId": {
+      "$oid": "660000000000000000000017"
+    },
+    "studentId": "STU2017",
+    "phone": "+91 9100000017",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002018"
+    },
+    "userId": {
+      "$oid": "660000000000000000000018"
+    },
+    "studentId": "STU2018",
+    "phone": "+91 9100000018",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002019"
+    },
+    "userId": {
+      "$oid": "660000000000000000000019"
+    },
+    "studentId": "STU2019",
+    "phone": "+91 9100000019",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002020"
+    },
+    "userId": {
+      "$oid": "660000000000000000000020"
+    },
+    "studentId": "STU2020",
+    "phone": "+91 9100000020",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002021"
+    },
+    "userId": {
+      "$oid": "660000000000000000000021"
+    },
+    "studentId": "STU2021",
+    "phone": "+91 9100000021",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002022"
+    },
+    "userId": {
+      "$oid": "660000000000000000000022"
+    },
+    "studentId": "STU2022",
+    "phone": "+91 9100000022",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002023"
+    },
+    "userId": {
+      "$oid": "660000000000000000000023"
+    },
+    "studentId": "STU2023",
+    "phone": "+91 9100000023",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002024"
+    },
+    "userId": {
+      "$oid": "660000000000000000000024"
+    },
+    "studentId": "STU2024",
+    "phone": "+91 9100000024",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002025"
+    },
+    "userId": {
+      "$oid": "660000000000000000000025"
+    },
+    "studentId": "STU2025",
+    "phone": "+91 9100000025",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002026"
+    },
+    "userId": {
+      "$oid": "660000000000000000000026"
+    },
+    "studentId": "STU2026",
+    "phone": "+91 9100000026",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002027"
+    },
+    "userId": {
+      "$oid": "660000000000000000000027"
+    },
+    "studentId": "STU2027",
+    "phone": "+91 9100000027",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002028"
+    },
+    "userId": {
+      "$oid": "660000000000000000000028"
+    },
+    "studentId": "STU2028",
+    "phone": "+91 9100000028",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002029"
+    },
+    "userId": {
+      "$oid": "660000000000000000000029"
+    },
+    "studentId": "STU2029",
+    "phone": "+91 9100000029",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002030"
+    },
+    "userId": {
+      "$oid": "660000000000000000000030"
+    },
+    "studentId": "STU2030",
+    "phone": "+91 9100000030",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002031"
+    },
+    "userId": {
+      "$oid": "660000000000000000000031"
+    },
+    "studentId": "STU2031",
+    "phone": "+91 9100000031",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002032"
+    },
+    "userId": {
+      "$oid": "660000000000000000000032"
+    },
+    "studentId": "STU2032",
+    "phone": "+91 9100000032",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002033"
+    },
+    "userId": {
+      "$oid": "660000000000000000000033"
+    },
+    "studentId": "STU2033",
+    "phone": "+91 9100000033",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002034"
+    },
+    "userId": {
+      "$oid": "660000000000000000000034"
+    },
+    "studentId": "STU2034",
+    "phone": "+91 9100000034",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002035"
+    },
+    "userId": {
+      "$oid": "660000000000000000000035"
+    },
+    "studentId": "STU2035",
+    "phone": "+91 9100000035",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002036"
+    },
+    "userId": {
+      "$oid": "660000000000000000000036"
+    },
+    "studentId": "STU2036",
+    "phone": "+91 9100000036",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002037"
+    },
+    "userId": {
+      "$oid": "660000000000000000000037"
+    },
+    "studentId": "STU2037",
+    "phone": "+91 9100000037",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002038"
+    },
+    "userId": {
+      "$oid": "660000000000000000000038"
+    },
+    "studentId": "STU2038",
+    "phone": "+91 9100000038",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002039"
+    },
+    "userId": {
+      "$oid": "660000000000000000000039"
+    },
+    "studentId": "STU2039",
+    "phone": "+91 9100000039",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002040"
+    },
+    "userId": {
+      "$oid": "660000000000000000000040"
+    },
+    "studentId": "STU2040",
+    "phone": "+91 9100000040",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002041"
+    },
+    "userId": {
+      "$oid": "660000000000000000000041"
+    },
+    "studentId": "STU2041",
+    "phone": "+91 9100000041",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002042"
+    },
+    "userId": {
+      "$oid": "660000000000000000000042"
+    },
+    "studentId": "STU2042",
+    "phone": "+91 9100000042",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002043"
+    },
+    "userId": {
+      "$oid": "660000000000000000000043"
+    },
+    "studentId": "STU2043",
+    "phone": "+91 9100000043",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002044"
+    },
+    "userId": {
+      "$oid": "660000000000000000000044"
+    },
+    "studentId": "STU2044",
+    "phone": "+91 9100000044",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002045"
+    },
+    "userId": {
+      "$oid": "660000000000000000000045"
+    },
+    "studentId": "STU2045",
+    "phone": "+91 9100000045",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002046"
+    },
+    "userId": {
+      "$oid": "660000000000000000000046"
+    },
+    "studentId": "STU2046",
+    "phone": "+91 9100000046",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002047"
+    },
+    "userId": {
+      "$oid": "660000000000000000000047"
+    },
+    "studentId": "STU2047",
+    "phone": "+91 9100000047",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002048"
+    },
+    "userId": {
+      "$oid": "660000000000000000000048"
+    },
+    "studentId": "STU2048",
+    "phone": "+91 9100000048",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002049"
+    },
+    "userId": {
+      "$oid": "660000000000000000000049"
+    },
+    "studentId": "STU2049",
+    "phone": "+91 9100000049",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002050"
+    },
+    "userId": {
+      "$oid": "660000000000000000000050"
+    },
+    "studentId": "STU2050",
+    "phone": "+91 9100000050",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002051"
+    },
+    "userId": {
+      "$oid": "660000000000000000000051"
+    },
+    "studentId": "STU2051",
+    "phone": "+91 9100000051",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002052"
+    },
+    "userId": {
+      "$oid": "660000000000000000000052"
+    },
+    "studentId": "STU2052",
+    "phone": "+91 9100000052",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002053"
+    },
+    "userId": {
+      "$oid": "660000000000000000000053"
+    },
+    "studentId": "STU2053",
+    "phone": "+91 9100000053",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002054"
+    },
+    "userId": {
+      "$oid": "660000000000000000000054"
+    },
+    "studentId": "STU2054",
+    "phone": "+91 9100000054",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002055"
+    },
+    "userId": {
+      "$oid": "660000000000000000000055"
+    },
+    "studentId": "STU2055",
+    "phone": "+91 9100000055",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002056"
+    },
+    "userId": {
+      "$oid": "660000000000000000000056"
+    },
+    "studentId": "STU2056",
+    "phone": "+91 9100000056",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002057"
+    },
+    "userId": {
+      "$oid": "660000000000000000000057"
+    },
+    "studentId": "STU2057",
+    "phone": "+91 9100000057",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002058"
+    },
+    "userId": {
+      "$oid": "660000000000000000000058"
+    },
+    "studentId": "STU2058",
+    "phone": "+91 9100000058",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002059"
+    },
+    "userId": {
+      "$oid": "660000000000000000000059"
+    },
+    "studentId": "STU2059",
+    "phone": "+91 9100000059",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002060"
+    },
+    "userId": {
+      "$oid": "660000000000000000000060"
+    },
+    "studentId": "STU2060",
+    "phone": "+91 9100000060",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002061"
+    },
+    "userId": {
+      "$oid": "660000000000000000000061"
+    },
+    "studentId": "STU2061",
+    "phone": "+91 9100000061",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002062"
+    },
+    "userId": {
+      "$oid": "660000000000000000000062"
+    },
+    "studentId": "STU2062",
+    "phone": "+91 9100000062",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002063"
+    },
+    "userId": {
+      "$oid": "660000000000000000000063"
+    },
+    "studentId": "STU2063",
+    "phone": "+91 9100000063",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002064"
+    },
+    "userId": {
+      "$oid": "660000000000000000000064"
+    },
+    "studentId": "STU2064",
+    "phone": "+91 9100000064",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002065"
+    },
+    "userId": {
+      "$oid": "660000000000000000000065"
+    },
+    "studentId": "STU2065",
+    "phone": "+91 9100000065",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002066"
+    },
+    "userId": {
+      "$oid": "660000000000000000000066"
+    },
+    "studentId": "STU2066",
+    "phone": "+91 9100000066",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002067"
+    },
+    "userId": {
+      "$oid": "660000000000000000000067"
+    },
+    "studentId": "STU2067",
+    "phone": "+91 9100000067",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002068"
+    },
+    "userId": {
+      "$oid": "660000000000000000000068"
+    },
+    "studentId": "STU2068",
+    "phone": "+91 9100000068",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002069"
+    },
+    "userId": {
+      "$oid": "660000000000000000000069"
+    },
+    "studentId": "STU2069",
+    "phone": "+91 9100000069",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002070"
+    },
+    "userId": {
+      "$oid": "660000000000000000000070"
+    },
+    "studentId": "STU2070",
+    "phone": "+91 9100000070",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002071"
+    },
+    "userId": {
+      "$oid": "660000000000000000000071"
+    },
+    "studentId": "STU2071",
+    "phone": "+91 9100000071",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002072"
+    },
+    "userId": {
+      "$oid": "660000000000000000000072"
+    },
+    "studentId": "STU2072",
+    "phone": "+91 9100000072",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002073"
+    },
+    "userId": {
+      "$oid": "660000000000000000000073"
+    },
+    "studentId": "STU2073",
+    "phone": "+91 9100000073",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002074"
+    },
+    "userId": {
+      "$oid": "660000000000000000000074"
+    },
+    "studentId": "STU2074",
+    "phone": "+91 9100000074",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002075"
+    },
+    "userId": {
+      "$oid": "660000000000000000000075"
+    },
+    "studentId": "STU2075",
+    "phone": "+91 9100000075",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002076"
+    },
+    "userId": {
+      "$oid": "660000000000000000000076"
+    },
+    "studentId": "STU2076",
+    "phone": "+91 9100000076",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002077"
+    },
+    "userId": {
+      "$oid": "660000000000000000000077"
+    },
+    "studentId": "STU2077",
+    "phone": "+91 9100000077",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002078"
+    },
+    "userId": {
+      "$oid": "660000000000000000000078"
+    },
+    "studentId": "STU2078",
+    "phone": "+91 9100000078",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002079"
+    },
+    "userId": {
+      "$oid": "660000000000000000000079"
+    },
+    "studentId": "STU2079",
+    "phone": "+91 9100000079",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002080"
+    },
+    "userId": {
+      "$oid": "660000000000000000000080"
+    },
+    "studentId": "STU2080",
+    "phone": "+91 9100000080",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002081"
+    },
+    "userId": {
+      "$oid": "660000000000000000000081"
+    },
+    "studentId": "STU2081",
+    "phone": "+91 9100000081",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002082"
+    },
+    "userId": {
+      "$oid": "660000000000000000000082"
+    },
+    "studentId": "STU2082",
+    "phone": "+91 9100000082",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002083"
+    },
+    "userId": {
+      "$oid": "660000000000000000000083"
+    },
+    "studentId": "STU2083",
+    "phone": "+91 9100000083",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002084"
+    },
+    "userId": {
+      "$oid": "660000000000000000000084"
+    },
+    "studentId": "STU2084",
+    "phone": "+91 9100000084",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002085"
+    },
+    "userId": {
+      "$oid": "660000000000000000000085"
+    },
+    "studentId": "STU2085",
+    "phone": "+91 9100000085",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002086"
+    },
+    "userId": {
+      "$oid": "660000000000000000000086"
+    },
+    "studentId": "STU2086",
+    "phone": "+91 9100000086",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002087"
+    },
+    "userId": {
+      "$oid": "660000000000000000000087"
+    },
+    "studentId": "STU2087",
+    "phone": "+91 9100000087",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002088"
+    },
+    "userId": {
+      "$oid": "660000000000000000000088"
+    },
+    "studentId": "STU2088",
+    "phone": "+91 9100000088",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002089"
+    },
+    "userId": {
+      "$oid": "660000000000000000000089"
+    },
+    "studentId": "STU2089",
+    "phone": "+91 9100000089",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002090"
+    },
+    "userId": {
+      "$oid": "660000000000000000000090"
+    },
+    "studentId": "STU2090",
+    "phone": "+91 9100000090",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002091"
+    },
+    "userId": {
+      "$oid": "660000000000000000000091"
+    },
+    "studentId": "STU2091",
+    "phone": "+91 9100000091",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002092"
+    },
+    "userId": {
+      "$oid": "660000000000000000000092"
+    },
+    "studentId": "STU2092",
+    "phone": "+91 9100000092",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002093"
+    },
+    "userId": {
+      "$oid": "660000000000000000000093"
+    },
+    "studentId": "STU2093",
+    "phone": "+91 9100000093",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002094"
+    },
+    "userId": {
+      "$oid": "660000000000000000000094"
+    },
+    "studentId": "STU2094",
+    "phone": "+91 9100000094",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002095"
+    },
+    "userId": {
+      "$oid": "660000000000000000000095"
+    },
+    "studentId": "STU2095",
+    "phone": "+91 9100000095",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002096"
+    },
+    "userId": {
+      "$oid": "660000000000000000000096"
+    },
+    "studentId": "STU2096",
+    "phone": "+91 9100000096",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002097"
+    },
+    "userId": {
+      "$oid": "660000000000000000000097"
+    },
+    "studentId": "STU2097",
+    "phone": "+91 9100000097",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002098"
+    },
+    "userId": {
+      "$oid": "660000000000000000000098"
+    },
+    "studentId": "STU2098",
+    "phone": "+91 9100000098",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002099"
+    },
+    "userId": {
+      "$oid": "660000000000000000000099"
+    },
+    "studentId": "STU2099",
+    "phone": "+91 9100000099",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002100"
+    },
+    "userId": {
+      "$oid": "660000000000000000000100"
+    },
+    "studentId": "STU2100",
+    "phone": "+91 9100000100",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002101"
+    },
+    "userId": {
+      "$oid": "660000000000000000000101"
+    },
+    "studentId": "STU2101",
+    "phone": "+91 9100000101",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002102"
+    },
+    "userId": {
+      "$oid": "660000000000000000000102"
+    },
+    "studentId": "STU2102",
+    "phone": "+91 9100000102",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002103"
+    },
+    "userId": {
+      "$oid": "660000000000000000000103"
+    },
+    "studentId": "STU2103",
+    "phone": "+91 9100000103",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002104"
+    },
+    "userId": {
+      "$oid": "660000000000000000000104"
+    },
+    "studentId": "STU2104",
+    "phone": "+91 9100000104",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002105"
+    },
+    "userId": {
+      "$oid": "660000000000000000000105"
+    },
+    "studentId": "STU2105",
+    "phone": "+91 9100000105",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002106"
+    },
+    "userId": {
+      "$oid": "660000000000000000000106"
+    },
+    "studentId": "STU2106",
+    "phone": "+91 9100000106",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002107"
+    },
+    "userId": {
+      "$oid": "660000000000000000000107"
+    },
+    "studentId": "STU2107",
+    "phone": "+91 9100000107",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002108"
+    },
+    "userId": {
+      "$oid": "660000000000000000000108"
+    },
+    "studentId": "STU2108",
+    "phone": "+91 9100000108",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002109"
+    },
+    "userId": {
+      "$oid": "660000000000000000000109"
+    },
+    "studentId": "STU2109",
+    "phone": "+91 9100000109",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002110"
+    },
+    "userId": {
+      "$oid": "660000000000000000000110"
+    },
+    "studentId": "STU2110",
+    "phone": "+91 9100000110",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002111"
+    },
+    "userId": {
+      "$oid": "660000000000000000000111"
+    },
+    "studentId": "STU2111",
+    "phone": "+91 9100000111",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002112"
+    },
+    "userId": {
+      "$oid": "660000000000000000000112"
+    },
+    "studentId": "STU2112",
+    "phone": "+91 9100000112",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002113"
+    },
+    "userId": {
+      "$oid": "660000000000000000000113"
+    },
+    "studentId": "STU2113",
+    "phone": "+91 9100000113",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002114"
+    },
+    "userId": {
+      "$oid": "660000000000000000000114"
+    },
+    "studentId": "STU2114",
+    "phone": "+91 9100000114",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002115"
+    },
+    "userId": {
+      "$oid": "660000000000000000000115"
+    },
+    "studentId": "STU2115",
+    "phone": "+91 9100000115",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002116"
+    },
+    "userId": {
+      "$oid": "660000000000000000000116"
+    },
+    "studentId": "STU2116",
+    "phone": "+91 9100000116",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002117"
+    },
+    "userId": {
+      "$oid": "660000000000000000000117"
+    },
+    "studentId": "STU2117",
+    "phone": "+91 9100000117",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002118"
+    },
+    "userId": {
+      "$oid": "660000000000000000000118"
+    },
+    "studentId": "STU2118",
+    "phone": "+91 9100000118",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002119"
+    },
+    "userId": {
+      "$oid": "660000000000000000000119"
+    },
+    "studentId": "STU2119",
+    "phone": "+91 9100000119",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002120"
+    },
+    "userId": {
+      "$oid": "660000000000000000000120"
+    },
+    "studentId": "STU2120",
+    "phone": "+91 9100000120",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002121"
+    },
+    "userId": {
+      "$oid": "660000000000000000000121"
+    },
+    "studentId": "STU2121",
+    "phone": "+91 9100000121",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002122"
+    },
+    "userId": {
+      "$oid": "660000000000000000000122"
+    },
+    "studentId": "STU2122",
+    "phone": "+91 9100000122",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002123"
+    },
+    "userId": {
+      "$oid": "660000000000000000000123"
+    },
+    "studentId": "STU2123",
+    "phone": "+91 9100000123",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002124"
+    },
+    "userId": {
+      "$oid": "660000000000000000000124"
+    },
+    "studentId": "STU2124",
+    "phone": "+91 9100000124",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002125"
+    },
+    "userId": {
+      "$oid": "660000000000000000000125"
+    },
+    "studentId": "STU2125",
+    "phone": "+91 9100000125",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002126"
+    },
+    "userId": {
+      "$oid": "660000000000000000000126"
+    },
+    "studentId": "STU2126",
+    "phone": "+91 9100000126",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002127"
+    },
+    "userId": {
+      "$oid": "660000000000000000000127"
+    },
+    "studentId": "STU2127",
+    "phone": "+91 9100000127",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002128"
+    },
+    "userId": {
+      "$oid": "660000000000000000000128"
+    },
+    "studentId": "STU2128",
+    "phone": "+91 9100000128",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002129"
+    },
+    "userId": {
+      "$oid": "660000000000000000000129"
+    },
+    "studentId": "STU2129",
+    "phone": "+91 9100000129",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002130"
+    },
+    "userId": {
+      "$oid": "660000000000000000000130"
+    },
+    "studentId": "STU2130",
+    "phone": "+91 9100000130",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002131"
+    },
+    "userId": {
+      "$oid": "660000000000000000000131"
+    },
+    "studentId": "STU2131",
+    "phone": "+91 9100000131",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002132"
+    },
+    "userId": {
+      "$oid": "660000000000000000000132"
+    },
+    "studentId": "STU2132",
+    "phone": "+91 9100000132",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002133"
+    },
+    "userId": {
+      "$oid": "660000000000000000000133"
+    },
+    "studentId": "STU2133",
+    "phone": "+91 9100000133",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002134"
+    },
+    "userId": {
+      "$oid": "660000000000000000000134"
+    },
+    "studentId": "STU2134",
+    "phone": "+91 9100000134",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002135"
+    },
+    "userId": {
+      "$oid": "660000000000000000000135"
+    },
+    "studentId": "STU2135",
+    "phone": "+91 9100000135",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002136"
+    },
+    "userId": {
+      "$oid": "660000000000000000000136"
+    },
+    "studentId": "STU2136",
+    "phone": "+91 9100000136",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002137"
+    },
+    "userId": {
+      "$oid": "660000000000000000000137"
+    },
+    "studentId": "STU2137",
+    "phone": "+91 9100000137",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002138"
+    },
+    "userId": {
+      "$oid": "660000000000000000000138"
+    },
+    "studentId": "STU2138",
+    "phone": "+91 9100000138",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002139"
+    },
+    "userId": {
+      "$oid": "660000000000000000000139"
+    },
+    "studentId": "STU2139",
+    "phone": "+91 9100000139",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002140"
+    },
+    "userId": {
+      "$oid": "660000000000000000000140"
+    },
+    "studentId": "STU2140",
+    "phone": "+91 9100000140",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002141"
+    },
+    "userId": {
+      "$oid": "660000000000000000000141"
+    },
+    "studentId": "STU2141",
+    "phone": "+91 9100000141",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002142"
+    },
+    "userId": {
+      "$oid": "660000000000000000000142"
+    },
+    "studentId": "STU2142",
+    "phone": "+91 9100000142",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002143"
+    },
+    "userId": {
+      "$oid": "660000000000000000000143"
+    },
+    "studentId": "STU2143",
+    "phone": "+91 9100000143",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002144"
+    },
+    "userId": {
+      "$oid": "660000000000000000000144"
+    },
+    "studentId": "STU2144",
+    "phone": "+91 9100000144",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002145"
+    },
+    "userId": {
+      "$oid": "660000000000000000000145"
+    },
+    "studentId": "STU2145",
+    "phone": "+91 9100000145",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002146"
+    },
+    "userId": {
+      "$oid": "660000000000000000000146"
+    },
+    "studentId": "STU2146",
+    "phone": "+91 9100000146",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002147"
+    },
+    "userId": {
+      "$oid": "660000000000000000000147"
+    },
+    "studentId": "STU2147",
+    "phone": "+91 9100000147",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002148"
+    },
+    "userId": {
+      "$oid": "660000000000000000000148"
+    },
+    "studentId": "STU2148",
+    "phone": "+91 9100000148",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002149"
+    },
+    "userId": {
+      "$oid": "660000000000000000000149"
+    },
+    "studentId": "STU2149",
+    "phone": "+91 9100000149",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002150"
+    },
+    "userId": {
+      "$oid": "660000000000000000000150"
+    },
+    "studentId": "STU2150",
+    "phone": "+91 9100000150",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002151"
+    },
+    "userId": {
+      "$oid": "660000000000000000000151"
+    },
+    "studentId": "STU2151",
+    "phone": "+91 9100000151",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002152"
+    },
+    "userId": {
+      "$oid": "660000000000000000000152"
+    },
+    "studentId": "STU2152",
+    "phone": "+91 9100000152",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002153"
+    },
+    "userId": {
+      "$oid": "660000000000000000000153"
+    },
+    "studentId": "STU2153",
+    "phone": "+91 9100000153",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002154"
+    },
+    "userId": {
+      "$oid": "660000000000000000000154"
+    },
+    "studentId": "STU2154",
+    "phone": "+91 9100000154",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002155"
+    },
+    "userId": {
+      "$oid": "660000000000000000000155"
+    },
+    "studentId": "STU2155",
+    "phone": "+91 9100000155",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002156"
+    },
+    "userId": {
+      "$oid": "660000000000000000000156"
+    },
+    "studentId": "STU2156",
+    "phone": "+91 9100000156",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002157"
+    },
+    "userId": {
+      "$oid": "660000000000000000000157"
+    },
+    "studentId": "STU2157",
+    "phone": "+91 9100000157",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002158"
+    },
+    "userId": {
+      "$oid": "660000000000000000000158"
+    },
+    "studentId": "STU2158",
+    "phone": "+91 9100000158",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002159"
+    },
+    "userId": {
+      "$oid": "660000000000000000000159"
+    },
+    "studentId": "STU2159",
+    "phone": "+91 9100000159",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002160"
+    },
+    "userId": {
+      "$oid": "660000000000000000000160"
+    },
+    "studentId": "STU2160",
+    "phone": "+91 9100000160",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002161"
+    },
+    "userId": {
+      "$oid": "660000000000000000000161"
+    },
+    "studentId": "STU2161",
+    "phone": "+91 9100000161",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002162"
+    },
+    "userId": {
+      "$oid": "660000000000000000000162"
+    },
+    "studentId": "STU2162",
+    "phone": "+91 9100000162",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002163"
+    },
+    "userId": {
+      "$oid": "660000000000000000000163"
+    },
+    "studentId": "STU2163",
+    "phone": "+91 9100000163",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002164"
+    },
+    "userId": {
+      "$oid": "660000000000000000000164"
+    },
+    "studentId": "STU2164",
+    "phone": "+91 9100000164",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002165"
+    },
+    "userId": {
+      "$oid": "660000000000000000000165"
+    },
+    "studentId": "STU2165",
+    "phone": "+91 9100000165",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002166"
+    },
+    "userId": {
+      "$oid": "660000000000000000000166"
+    },
+    "studentId": "STU2166",
+    "phone": "+91 9100000166",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002167"
+    },
+    "userId": {
+      "$oid": "660000000000000000000167"
+    },
+    "studentId": "STU2167",
+    "phone": "+91 9100000167",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002168"
+    },
+    "userId": {
+      "$oid": "660000000000000000000168"
+    },
+    "studentId": "STU2168",
+    "phone": "+91 9100000168",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002169"
+    },
+    "userId": {
+      "$oid": "660000000000000000000169"
+    },
+    "studentId": "STU2169",
+    "phone": "+91 9100000169",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002170"
+    },
+    "userId": {
+      "$oid": "660000000000000000000170"
+    },
+    "studentId": "STU2170",
+    "phone": "+91 9100000170",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002171"
+    },
+    "userId": {
+      "$oid": "660000000000000000000171"
+    },
+    "studentId": "STU2171",
+    "phone": "+91 9100000171",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002172"
+    },
+    "userId": {
+      "$oid": "660000000000000000000172"
+    },
+    "studentId": "STU2172",
+    "phone": "+91 9100000172",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002173"
+    },
+    "userId": {
+      "$oid": "660000000000000000000173"
+    },
+    "studentId": "STU2173",
+    "phone": "+91 9100000173",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002174"
+    },
+    "userId": {
+      "$oid": "660000000000000000000174"
+    },
+    "studentId": "STU2174",
+    "phone": "+91 9100000174",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002175"
+    },
+    "userId": {
+      "$oid": "660000000000000000000175"
+    },
+    "studentId": "STU2175",
+    "phone": "+91 9100000175",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002176"
+    },
+    "userId": {
+      "$oid": "660000000000000000000176"
+    },
+    "studentId": "STU2176",
+    "phone": "+91 9100000176",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002177"
+    },
+    "userId": {
+      "$oid": "660000000000000000000177"
+    },
+    "studentId": "STU2177",
+    "phone": "+91 9100000177",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002178"
+    },
+    "userId": {
+      "$oid": "660000000000000000000178"
+    },
+    "studentId": "STU2178",
+    "phone": "+91 9100000178",
+    "location": "Surat, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002179"
+    },
+    "userId": {
+      "$oid": "660000000000000000000179"
+    },
+    "studentId": "STU2179",
+    "phone": "+91 9100000179",
+    "location": "Vadodara, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002180"
+    },
+    "userId": {
+      "$oid": "660000000000000000000180"
+    },
+    "studentId": "STU2180",
+    "phone": "+91 9100000180",
+    "location": "Rajkot, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002181"
+    },
+    "userId": {
+      "$oid": "660000000000000000000181"
+    },
+    "studentId": "STU2181",
+    "phone": "+91 9100000181",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002182"
+    },
+    "userId": {
+      "$oid": "660000000000000000000182"
+    },
+    "studentId": "STU2182",
+    "phone": "+91 9100000182",
+    "location": "Anand, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002183"
+    },
+    "userId": {
+      "$oid": "660000000000000000000183"
+    },
+    "studentId": "STU2183",
+    "phone": "+91 9100000183",
+    "location": "Mumbai, Maharashtra",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002184"
+    },
+    "userId": {
+      "$oid": "660000000000000000000184"
+    },
+    "studentId": "STU2184",
+    "phone": "+91 9100000184",
+    "location": "Pune, Maharashtra",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002185"
+    },
+    "userId": {
+      "$oid": "660000000000000000000185"
+    },
+    "studentId": "STU2185",
+    "phone": "+91 9100000185",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002186"
+    },
+    "userId": {
+      "$oid": "660000000000000000000186"
+    },
+    "studentId": "STU2186",
+    "phone": "+91 9100000186",
+    "location": "Surat, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002187"
+    },
+    "userId": {
+      "$oid": "660000000000000000000187"
+    },
+    "studentId": "STU2187",
+    "phone": "+91 9100000187",
+    "location": "Vadodara, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002188"
+    },
+    "userId": {
+      "$oid": "660000000000000000000188"
+    },
+    "studentId": "STU2188",
+    "phone": "+91 9100000188",
+    "location": "Rajkot, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002189"
+    },
+    "userId": {
+      "$oid": "660000000000000000000189"
+    },
+    "studentId": "STU2189",
+    "phone": "+91 9100000189",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2026,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002190"
+    },
+    "userId": {
+      "$oid": "660000000000000000000190"
+    },
+    "studentId": "STU2190",
+    "phone": "+91 9100000190",
+    "location": "Anand, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2027,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002191"
+    },
+    "userId": {
+      "$oid": "660000000000000000000191"
+    },
+    "studentId": "STU2191",
+    "phone": "+91 9100000191",
+    "location": "Mumbai, Maharashtra",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2028,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002192"
+    },
+    "userId": {
+      "$oid": "660000000000000000000192"
+    },
+    "studentId": "STU2192",
+    "phone": "+91 9100000192",
+    "location": "Pune, Maharashtra",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2025,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002193"
+    },
+    "userId": {
+      "$oid": "660000000000000000000193"
+    },
+    "studentId": "STU2193",
+    "phone": "+91 9100000193",
+    "location": "Ahmedabad, Gujarat",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2026,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002194"
+    },
+    "userId": {
+      "$oid": "660000000000000000000194"
+    },
+    "studentId": "STU2194",
+    "phone": "+91 9100000194",
+    "location": "Surat, Gujarat",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2027,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002195"
+    },
+    "userId": {
+      "$oid": "660000000000000000000195"
+    },
+    "studentId": "STU2195",
+    "phone": "+91 9100000195",
+    "location": "Vadodara, Gujarat",
+    "department": "Mechanical",
+    "course": "B.E. Mechanical",
+    "graduationYear": 2028,
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "Excel"
+    ],
+    "interests": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "bio": "Interested in design tools, production systems, and automation.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002196"
+    },
+    "userId": {
+      "$oid": "660000000000000000000196"
+    },
+    "studentId": "STU2196",
+    "phone": "+91 9100000196",
+    "location": "Rajkot, Gujarat",
+    "department": "Management",
+    "course": "BBA",
+    "graduationYear": 2025,
+    "skills": [
+      "Presentation",
+      "Research",
+      "Marketing"
+    ],
+    "interests": [
+      "Startups",
+      "Networking"
+    ],
+    "bio": "Explores business growth, product thinking, and campus leadership.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002197"
+    },
+    "userId": {
+      "$oid": "660000000000000000000197"
+    },
+    "studentId": "STU2197",
+    "phone": "+91 9100000197",
+    "location": "Gandhinagar, Gujarat",
+    "department": "Civil",
+    "course": "B.E. Civil",
+    "graduationYear": 2026,
+    "skills": [
+      "Planning",
+      "Surveying",
+      "CAD"
+    ],
+    "interests": [
+      "Infrastructure",
+      "Sustainability"
+    ],
+    "bio": "Focused on practical infrastructure projects and sustainable development.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002198"
+    },
+    "userId": {
+      "$oid": "660000000000000000000198"
+    },
+    "studentId": "STU2198",
+    "phone": "+91 9100000198",
+    "location": "Anand, Gujarat",
+    "department": "Electronics",
+    "course": "B.Tech Electronics",
+    "graduationYear": 2027,
+    "skills": [
+      "Embedded C",
+      "PCB Design",
+      "IoT"
+    ],
+    "interests": [
+      "Circuits",
+      "Innovation"
+    ],
+    "bio": "Loves building smart systems with hardware and software together.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002199"
+    },
+    "userId": {
+      "$oid": "660000000000000000000199"
+    },
+    "studentId": "STU2199",
+    "phone": "+91 9100000199",
+    "location": "Mumbai, Maharashtra",
+    "department": "Computer Science",
+    "course": "B.Tech Computer Science",
+    "graduationYear": 2028,
+    "skills": [
+      "React",
+      "Node.js",
+      "Git"
+    ],
+    "interests": [
+      "Hackathons",
+      "Mentorship"
+    ],
+    "bio": "Builds modern web apps and enjoys solving real campus problems.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000002200"
+    },
+    "userId": {
+      "$oid": "660000000000000000000200"
+    },
+    "studentId": "STU2200",
+    "phone": "+91 9100000200",
+    "location": "Pune, Maharashtra",
+    "department": "Information Technology",
+    "course": "B.Tech IT",
+    "graduationYear": 2025,
+    "skills": [
+      "UI Design",
+      "Figma",
+      "Canva"
+    ],
+    "interests": [
+      "Design Systems",
+      "Community"
+    ],
+    "bio": "Enjoys designing polished interfaces and collaborating on student initiatives.",
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  }
+]

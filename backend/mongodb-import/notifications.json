@@ -1,0 +1,182 @@
+[
+  {
+    "_id": {
+      "$oid": "660000000000000000000801"
+    },
+    "userId": {
+      "$oid": "660000000000000000000001"
+    },
+    "title": "Welcome to Alumni Portal",
+    "type": "success",
+    "message": "Your student account is ready. Explore alumni profiles and events.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000802"
+    },
+    "userId": {
+      "$oid": "660000000000000000000002"
+    },
+    "title": "Career Guidance Session",
+    "type": "event",
+    "message": "Registration is open for the upcoming career guidance session.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000803"
+    },
+    "userId": {
+      "$oid": "660000000000000000000003"
+    },
+    "title": "Mentorship Request Accepted",
+    "type": "success",
+    "message": "An alumni mentor has accepted your connection request.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000804"
+    },
+    "userId": {
+      "$oid": "660000000000000000000004"
+    },
+    "title": "Tech Talk Reminder",
+    "type": "event",
+    "message": "Do not miss the Cloud and AI tech talk this month.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000805"
+    },
+    "userId": {
+      "$oid": "660000000000000000000101"
+    },
+    "title": "New Student Connection",
+    "type": "info",
+    "message": "A student has sent you a connection request for mentorship.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000806"
+    },
+    "userId": {
+      "$oid": "660000000000000000000102"
+    },
+    "title": "Founder Meetup Invite",
+    "type": "event",
+    "message": "You are invited to the Startup Founder Meetup.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000807"
+    },
+    "userId": {
+      "$oid": "660000000000000000000103"
+    },
+    "title": "Story Published",
+    "type": "success",
+    "message": "Your success story is now visible to students on the portal.",
+    "isRead": true,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000808"
+    },
+    "userId": {
+      "$oid": "660000000000000000000104"
+    },
+    "title": "Upcoming Reunion",
+    "type": "warning",
+    "message": "Seats for the alumni reunion are filling up quickly.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000000809"
+    },
+    "userId": {
+      "$oid": "660000000000000000000105"
+    },
+    "title": "Mentorship Breakfast",
+    "type": "event",
+    "message": "You have been shortlisted as a mentor for the breakfast session.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000000080a"
+    },
+    "userId": {
+      "$oid": "660000000000000000000106"
+    },
+    "title": "Profile Update Tip",
+    "type": "info",
+    "message": "Add more skills to your profile to help students discover you.",
+    "isRead": false,
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  }
+]

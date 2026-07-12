@@ -1,0 +1,6470 @@
+[
+  {
+    "_id": {
+      "$oid": "660000000000000000003001"
+    },
+    "userId": {
+      "$oid": "660000000000000000001001"
+    },
+    "phone": "+91 9200000001",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2011,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 1",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 15,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/dev-nair-1",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003002"
+    },
+    "userId": {
+      "$oid": "660000000000000000001002"
+    },
+    "phone": "+91 9200000002",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2012,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 1",
+    "jobTitle": "Marketing Lead",
+    "experience": 14,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/kavya-kulkarni-2",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003003"
+    },
+    "userId": {
+      "$oid": "660000000000000000001003"
+    },
+    "phone": "+91 9200000003",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2013,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 1",
+    "jobTitle": "DevOps Engineer",
+    "experience": 13,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/harsh-malhotra-3",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003004"
+    },
+    "userId": {
+      "$oid": "660000000000000000001004"
+    },
+    "phone": "+91 9200000004",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2014,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 1",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 12,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/ishita-chauhan-4",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003005"
+    },
+    "userId": {
+      "$oid": "660000000000000000001005"
+    },
+    "phone": "+91 9200000005",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2015,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 1",
+    "jobTitle": "Financial Analyst",
+    "experience": 11,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/pranav-bansal-5",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003006"
+    },
+    "userId": {
+      "$oid": "660000000000000000001006"
+    },
+    "phone": "+91 9200000006",
+    "location": "Delhi, India",
+    "graduationYear": 2016,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 1",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 10,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/tanvi-saxena-6",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003007"
+    },
+    "userId": {
+      "$oid": "660000000000000000001007"
+    },
+    "phone": "+91 9200000007",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2017,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 1",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 9,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/vivaan-tiwari-7",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003008"
+    },
+    "userId": {
+      "$oid": "660000000000000000001008"
+    },
+    "phone": "+91 9200000008",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2018,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 1",
+    "jobTitle": "Marketing Lead",
+    "experience": 8,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/rohan-yadav-8",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003009"
+    },
+    "userId": {
+      "$oid": "660000000000000000001009"
+    },
+    "phone": "+91 9200000009",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2019,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 1",
+    "jobTitle": "DevOps Engineer",
+    "experience": 7,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/priya-prajapati-9",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003010"
+    },
+    "userId": {
+      "$oid": "660000000000000000001010"
+    },
+    "phone": "+91 9200000010",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2020,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 1",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 6,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/neha-shah-10",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003011"
+    },
+    "userId": {
+      "$oid": "660000000000000000001011"
+    },
+    "phone": "+91 9200000011",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2021,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 2",
+    "jobTitle": "Financial Analyst",
+    "experience": 5,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/karan-patel-11",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003012"
+    },
+    "userId": {
+      "$oid": "660000000000000000001012"
+    },
+    "phone": "+91 9200000012",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2022,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 2",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 4,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/sneha-mehta-12",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003013"
+    },
+    "userId": {
+      "$oid": "660000000000000000001013"
+    },
+    "phone": "+91 9200000013",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2010,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 2",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 16,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/jay-desai-13",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003014"
+    },
+    "userId": {
+      "$oid": "660000000000000000001014"
+    },
+    "phone": "+91 9200000014",
+    "location": "Delhi, India",
+    "graduationYear": 2011,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 2",
+    "jobTitle": "Marketing Lead",
+    "experience": 15,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/aditi-trivedi-14",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003015"
+    },
+    "userId": {
+      "$oid": "660000000000000000001015"
+    },
+    "phone": "+91 9200000015",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2012,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 2",
+    "jobTitle": "DevOps Engineer",
+    "experience": 14,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/manav-joshi-15",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003016"
+    },
+    "userId": {
+      "$oid": "660000000000000000001016"
+    },
+    "phone": "+91 9200000016",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2013,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 2",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 13,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/pooja-rana-16",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003017"
+    },
+    "userId": {
+      "$oid": "660000000000000000001017"
+    },
+    "phone": "+91 9200000017",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2014,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 2",
+    "jobTitle": "Financial Analyst",
+    "experience": 12,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/dhruv-bhatt-17",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003018"
+    },
+    "userId": {
+      "$oid": "660000000000000000001018"
+    },
+    "phone": "+91 9200000018",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2015,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 2",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 11,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/isha-kapoor-18",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003019"
+    },
+    "userId": {
+      "$oid": "660000000000000000001019"
+    },
+    "phone": "+91 9200000019",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2016,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 2",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 10,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/arjun-modi-19",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003020"
+    },
+    "userId": {
+      "$oid": "660000000000000000001020"
+    },
+    "phone": "+91 9200000020",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2017,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 2",
+    "jobTitle": "Marketing Lead",
+    "experience": 9,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/simran-verma-20",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003021"
+    },
+    "userId": {
+      "$oid": "660000000000000000001021"
+    },
+    "phone": "+91 9200000021",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2018,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 3",
+    "jobTitle": "DevOps Engineer",
+    "experience": 8,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/vikram-nair-21",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003022"
+    },
+    "userId": {
+      "$oid": "660000000000000000001022"
+    },
+    "phone": "+91 9200000022",
+    "location": "Delhi, India",
+    "graduationYear": 2019,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 3",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 7,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/meera-kulkarni-22",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003023"
+    },
+    "userId": {
+      "$oid": "660000000000000000001023"
+    },
+    "phone": "+91 9200000023",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2020,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 3",
+    "jobTitle": "Financial Analyst",
+    "experience": 6,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/aarav-malhotra-23",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003024"
+    },
+    "userId": {
+      "$oid": "660000000000000000001024"
+    },
+    "phone": "+91 9200000024",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2021,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 3",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 5,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/diya-chauhan-24",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003025"
+    },
+    "userId": {
+      "$oid": "660000000000000000001025"
+    },
+    "phone": "+91 9200000025",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2022,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 3",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 4,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/krish-bansal-25",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003026"
+    },
+    "userId": {
+      "$oid": "660000000000000000001026"
+    },
+    "phone": "+91 9200000026",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2010,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 3",
+    "jobTitle": "Marketing Lead",
+    "experience": 16,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/mira-saxena-26",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003027"
+    },
+    "userId": {
+      "$oid": "660000000000000000001027"
+    },
+    "phone": "+91 9200000027",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2011,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 3",
+    "jobTitle": "DevOps Engineer",
+    "experience": 15,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/yash-tiwari-27",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003028"
+    },
+    "userId": {
+      "$oid": "660000000000000000001028"
+    },
+    "phone": "+91 9200000028",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2012,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 3",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 14,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/anaya-yadav-28",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003029"
+    },
+    "userId": {
+      "$oid": "660000000000000000001029"
+    },
+    "phone": "+91 9200000029",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2013,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 3",
+    "jobTitle": "Financial Analyst",
+    "experience": 13,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/nisarg-prajapati-29",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003030"
+    },
+    "userId": {
+      "$oid": "660000000000000000001030"
+    },
+    "phone": "+91 9200000030",
+    "location": "Delhi, India",
+    "graduationYear": 2014,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 3",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 12,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/riya-shah-30",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003031"
+    },
+    "userId": {
+      "$oid": "660000000000000000001031"
+    },
+    "phone": "+91 9200000031",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2015,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 4",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 11,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/dev-patel-31",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003032"
+    },
+    "userId": {
+      "$oid": "660000000000000000001032"
+    },
+    "phone": "+91 9200000032",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2016,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 4",
+    "jobTitle": "Marketing Lead",
+    "experience": 10,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/kavya-mehta-32",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003033"
+    },
+    "userId": {
+      "$oid": "660000000000000000001033"
+    },
+    "phone": "+91 9200000033",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2017,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 4",
+    "jobTitle": "DevOps Engineer",
+    "experience": 9,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/harsh-desai-33",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003034"
+    },
+    "userId": {
+      "$oid": "660000000000000000001034"
+    },
+    "phone": "+91 9200000034",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2018,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 4",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 8,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/ishita-trivedi-34",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003035"
+    },
+    "userId": {
+      "$oid": "660000000000000000001035"
+    },
+    "phone": "+91 9200000035",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2019,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 4",
+    "jobTitle": "Financial Analyst",
+    "experience": 7,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/pranav-joshi-35",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003036"
+    },
+    "userId": {
+      "$oid": "660000000000000000001036"
+    },
+    "phone": "+91 9200000036",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2020,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 4",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 6,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/tanvi-rana-36",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003037"
+    },
+    "userId": {
+      "$oid": "660000000000000000001037"
+    },
+    "phone": "+91 9200000037",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2021,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 4",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 5,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/vivaan-bhatt-37",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003038"
+    },
+    "userId": {
+      "$oid": "660000000000000000001038"
+    },
+    "phone": "+91 9200000038",
+    "location": "Delhi, India",
+    "graduationYear": 2022,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 4",
+    "jobTitle": "Marketing Lead",
+    "experience": 4,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/rohan-kapoor-38",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003039"
+    },
+    "userId": {
+      "$oid": "660000000000000000001039"
+    },
+    "phone": "+91 9200000039",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2010,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 4",
+    "jobTitle": "DevOps Engineer",
+    "experience": 16,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/priya-modi-39",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003040"
+    },
+    "userId": {
+      "$oid": "660000000000000000001040"
+    },
+    "phone": "+91 9200000040",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2011,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 4",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 15,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/neha-verma-40",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003041"
+    },
+    "userId": {
+      "$oid": "660000000000000000001041"
+    },
+    "phone": "+91 9200000041",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2012,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 5",
+    "jobTitle": "Financial Analyst",
+    "experience": 14,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/karan-nair-41",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003042"
+    },
+    "userId": {
+      "$oid": "660000000000000000001042"
+    },
+    "phone": "+91 9200000042",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2013,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 5",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 13,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/sneha-kulkarni-42",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003043"
+    },
+    "userId": {
+      "$oid": "660000000000000000001043"
+    },
+    "phone": "+91 9200000043",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2014,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 5",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 12,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/jay-malhotra-43",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003044"
+    },
+    "userId": {
+      "$oid": "660000000000000000001044"
+    },
+    "phone": "+91 9200000044",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2015,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 5",
+    "jobTitle": "Marketing Lead",
+    "experience": 11,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/aditi-chauhan-44",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003045"
+    },
+    "userId": {
+      "$oid": "660000000000000000001045"
+    },
+    "phone": "+91 9200000045",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2016,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 5",
+    "jobTitle": "DevOps Engineer",
+    "experience": 10,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/manav-bansal-45",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003046"
+    },
+    "userId": {
+      "$oid": "660000000000000000001046"
+    },
+    "phone": "+91 9200000046",
+    "location": "Delhi, India",
+    "graduationYear": 2017,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 5",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 9,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/pooja-saxena-46",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003047"
+    },
+    "userId": {
+      "$oid": "660000000000000000001047"
+    },
+    "phone": "+91 9200000047",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2018,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 5",
+    "jobTitle": "Financial Analyst",
+    "experience": 8,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/dhruv-tiwari-47",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003048"
+    },
+    "userId": {
+      "$oid": "660000000000000000001048"
+    },
+    "phone": "+91 9200000048",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2019,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 5",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 7,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/isha-yadav-48",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003049"
+    },
+    "userId": {
+      "$oid": "660000000000000000001049"
+    },
+    "phone": "+91 9200000049",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2020,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 5",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 6,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/arjun-prajapati-49",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003050"
+    },
+    "userId": {
+      "$oid": "660000000000000000001050"
+    },
+    "phone": "+91 9200000050",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2021,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 5",
+    "jobTitle": "Marketing Lead",
+    "experience": 5,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/simran-shah-50",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003051"
+    },
+    "userId": {
+      "$oid": "660000000000000000001051"
+    },
+    "phone": "+91 9200000051",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2022,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 6",
+    "jobTitle": "DevOps Engineer",
+    "experience": 4,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/vikram-patel-51",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003052"
+    },
+    "userId": {
+      "$oid": "660000000000000000001052"
+    },
+    "phone": "+91 9200000052",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2010,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 6",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 16,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/meera-mehta-52",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003053"
+    },
+    "userId": {
+      "$oid": "660000000000000000001053"
+    },
+    "phone": "+91 9200000053",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2011,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 6",
+    "jobTitle": "Financial Analyst",
+    "experience": 15,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/aarav-desai-53",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003054"
+    },
+    "userId": {
+      "$oid": "660000000000000000001054"
+    },
+    "phone": "+91 9200000054",
+    "location": "Delhi, India",
+    "graduationYear": 2012,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 6",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 14,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/diya-trivedi-54",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003055"
+    },
+    "userId": {
+      "$oid": "660000000000000000001055"
+    },
+    "phone": "+91 9200000055",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2013,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 6",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 13,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/krish-joshi-55",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003056"
+    },
+    "userId": {
+      "$oid": "660000000000000000001056"
+    },
+    "phone": "+91 9200000056",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2014,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 6",
+    "jobTitle": "Marketing Lead",
+    "experience": 12,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/mira-rana-56",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003057"
+    },
+    "userId": {
+      "$oid": "660000000000000000001057"
+    },
+    "phone": "+91 9200000057",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2015,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 6",
+    "jobTitle": "DevOps Engineer",
+    "experience": 11,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/yash-bhatt-57",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003058"
+    },
+    "userId": {
+      "$oid": "660000000000000000001058"
+    },
+    "phone": "+91 9200000058",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2016,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 6",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 10,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/anaya-kapoor-58",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003059"
+    },
+    "userId": {
+      "$oid": "660000000000000000001059"
+    },
+    "phone": "+91 9200000059",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2017,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 6",
+    "jobTitle": "Financial Analyst",
+    "experience": 9,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/nisarg-modi-59",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003060"
+    },
+    "userId": {
+      "$oid": "660000000000000000001060"
+    },
+    "phone": "+91 9200000060",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2018,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 6",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 8,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/riya-verma-60",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003061"
+    },
+    "userId": {
+      "$oid": "660000000000000000001061"
+    },
+    "phone": "+91 9200000061",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2019,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 7",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 7,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/dev-nair-61",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003062"
+    },
+    "userId": {
+      "$oid": "660000000000000000001062"
+    },
+    "phone": "+91 9200000062",
+    "location": "Delhi, India",
+    "graduationYear": 2020,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 7",
+    "jobTitle": "Marketing Lead",
+    "experience": 6,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/kavya-kulkarni-62",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003063"
+    },
+    "userId": {
+      "$oid": "660000000000000000001063"
+    },
+    "phone": "+91 9200000063",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2021,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 7",
+    "jobTitle": "DevOps Engineer",
+    "experience": 5,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/harsh-malhotra-63",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003064"
+    },
+    "userId": {
+      "$oid": "660000000000000000001064"
+    },
+    "phone": "+91 9200000064",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2022,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 7",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 4,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/ishita-chauhan-64",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003065"
+    },
+    "userId": {
+      "$oid": "660000000000000000001065"
+    },
+    "phone": "+91 9200000065",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2010,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 7",
+    "jobTitle": "Financial Analyst",
+    "experience": 16,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/pranav-bansal-65",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003066"
+    },
+    "userId": {
+      "$oid": "660000000000000000001066"
+    },
+    "phone": "+91 9200000066",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2011,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 7",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 15,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/tanvi-saxena-66",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003067"
+    },
+    "userId": {
+      "$oid": "660000000000000000001067"
+    },
+    "phone": "+91 9200000067",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2012,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 7",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 14,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/vivaan-tiwari-67",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003068"
+    },
+    "userId": {
+      "$oid": "660000000000000000001068"
+    },
+    "phone": "+91 9200000068",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2013,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 7",
+    "jobTitle": "Marketing Lead",
+    "experience": 13,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/rohan-yadav-68",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003069"
+    },
+    "userId": {
+      "$oid": "660000000000000000001069"
+    },
+    "phone": "+91 9200000069",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2014,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 7",
+    "jobTitle": "DevOps Engineer",
+    "experience": 12,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/priya-prajapati-69",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003070"
+    },
+    "userId": {
+      "$oid": "660000000000000000001070"
+    },
+    "phone": "+91 9200000070",
+    "location": "Delhi, India",
+    "graduationYear": 2015,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 7",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 11,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/neha-shah-70",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003071"
+    },
+    "userId": {
+      "$oid": "660000000000000000001071"
+    },
+    "phone": "+91 9200000071",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2016,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 8",
+    "jobTitle": "Financial Analyst",
+    "experience": 10,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/karan-patel-71",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003072"
+    },
+    "userId": {
+      "$oid": "660000000000000000001072"
+    },
+    "phone": "+91 9200000072",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2017,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 8",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 9,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/sneha-mehta-72",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003073"
+    },
+    "userId": {
+      "$oid": "660000000000000000001073"
+    },
+    "phone": "+91 9200000073",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2018,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 8",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 8,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/jay-desai-73",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003074"
+    },
+    "userId": {
+      "$oid": "660000000000000000001074"
+    },
+    "phone": "+91 9200000074",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2019,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 8",
+    "jobTitle": "Marketing Lead",
+    "experience": 7,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/aditi-trivedi-74",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003075"
+    },
+    "userId": {
+      "$oid": "660000000000000000001075"
+    },
+    "phone": "+91 9200000075",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2020,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 8",
+    "jobTitle": "DevOps Engineer",
+    "experience": 6,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/manav-joshi-75",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003076"
+    },
+    "userId": {
+      "$oid": "660000000000000000001076"
+    },
+    "phone": "+91 9200000076",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2021,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 8",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 5,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/pooja-rana-76",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003077"
+    },
+    "userId": {
+      "$oid": "660000000000000000001077"
+    },
+    "phone": "+91 9200000077",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2022,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 8",
+    "jobTitle": "Financial Analyst",
+    "experience": 4,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/dhruv-bhatt-77",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003078"
+    },
+    "userId": {
+      "$oid": "660000000000000000001078"
+    },
+    "phone": "+91 9200000078",
+    "location": "Delhi, India",
+    "graduationYear": 2010,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 8",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 16,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/isha-kapoor-78",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003079"
+    },
+    "userId": {
+      "$oid": "660000000000000000001079"
+    },
+    "phone": "+91 9200000079",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2011,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 8",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 15,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/arjun-modi-79",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003080"
+    },
+    "userId": {
+      "$oid": "660000000000000000001080"
+    },
+    "phone": "+91 9200000080",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2012,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 8",
+    "jobTitle": "Marketing Lead",
+    "experience": 14,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/simran-verma-80",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003081"
+    },
+    "userId": {
+      "$oid": "660000000000000000001081"
+    },
+    "phone": "+91 9200000081",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2013,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 9",
+    "jobTitle": "DevOps Engineer",
+    "experience": 13,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/vikram-nair-81",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003082"
+    },
+    "userId": {
+      "$oid": "660000000000000000001082"
+    },
+    "phone": "+91 9200000082",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2014,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 9",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 12,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/meera-kulkarni-82",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003083"
+    },
+    "userId": {
+      "$oid": "660000000000000000001083"
+    },
+    "phone": "+91 9200000083",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2015,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 9",
+    "jobTitle": "Financial Analyst",
+    "experience": 11,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/aarav-malhotra-83",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003084"
+    },
+    "userId": {
+      "$oid": "660000000000000000001084"
+    },
+    "phone": "+91 9200000084",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2016,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 9",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 10,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/diya-chauhan-84",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003085"
+    },
+    "userId": {
+      "$oid": "660000000000000000001085"
+    },
+    "phone": "+91 9200000085",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2017,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 9",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 9,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/krish-bansal-85",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003086"
+    },
+    "userId": {
+      "$oid": "660000000000000000001086"
+    },
+    "phone": "+91 9200000086",
+    "location": "Delhi, India",
+    "graduationYear": 2018,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 9",
+    "jobTitle": "Marketing Lead",
+    "experience": 8,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/mira-saxena-86",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003087"
+    },
+    "userId": {
+      "$oid": "660000000000000000001087"
+    },
+    "phone": "+91 9200000087",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2019,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 9",
+    "jobTitle": "DevOps Engineer",
+    "experience": 7,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/yash-tiwari-87",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003088"
+    },
+    "userId": {
+      "$oid": "660000000000000000001088"
+    },
+    "phone": "+91 9200000088",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2020,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 9",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 6,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/anaya-yadav-88",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003089"
+    },
+    "userId": {
+      "$oid": "660000000000000000001089"
+    },
+    "phone": "+91 9200000089",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2021,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 9",
+    "jobTitle": "Financial Analyst",
+    "experience": 5,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/nisarg-prajapati-89",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003090"
+    },
+    "userId": {
+      "$oid": "660000000000000000001090"
+    },
+    "phone": "+91 9200000090",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2022,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 9",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 4,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/riya-shah-90",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003091"
+    },
+    "userId": {
+      "$oid": "660000000000000000001091"
+    },
+    "phone": "+91 9200000091",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2010,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 10",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 16,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/dev-patel-91",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003092"
+    },
+    "userId": {
+      "$oid": "660000000000000000001092"
+    },
+    "phone": "+91 9200000092",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2011,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 10",
+    "jobTitle": "Marketing Lead",
+    "experience": 15,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/kavya-mehta-92",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003093"
+    },
+    "userId": {
+      "$oid": "660000000000000000001093"
+    },
+    "phone": "+91 9200000093",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2012,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 10",
+    "jobTitle": "DevOps Engineer",
+    "experience": 14,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/harsh-desai-93",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003094"
+    },
+    "userId": {
+      "$oid": "660000000000000000001094"
+    },
+    "phone": "+91 9200000094",
+    "location": "Delhi, India",
+    "graduationYear": 2013,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 10",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 13,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/ishita-trivedi-94",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003095"
+    },
+    "userId": {
+      "$oid": "660000000000000000001095"
+    },
+    "phone": "+91 9200000095",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2014,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 10",
+    "jobTitle": "Financial Analyst",
+    "experience": 12,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/pranav-joshi-95",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003096"
+    },
+    "userId": {
+      "$oid": "660000000000000000001096"
+    },
+    "phone": "+91 9200000096",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2015,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 10",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 11,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/tanvi-rana-96",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003097"
+    },
+    "userId": {
+      "$oid": "660000000000000000001097"
+    },
+    "phone": "+91 9200000097",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2016,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 10",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 10,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/vivaan-bhatt-97",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003098"
+    },
+    "userId": {
+      "$oid": "660000000000000000001098"
+    },
+    "phone": "+91 9200000098",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2017,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 10",
+    "jobTitle": "Marketing Lead",
+    "experience": 9,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/rohan-kapoor-98",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003099"
+    },
+    "userId": {
+      "$oid": "660000000000000000001099"
+    },
+    "phone": "+91 9200000099",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2018,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 10",
+    "jobTitle": "DevOps Engineer",
+    "experience": 8,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/priya-modi-99",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003100"
+    },
+    "userId": {
+      "$oid": "660000000000000000001100"
+    },
+    "phone": "+91 9200000100",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2019,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 10",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 7,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/neha-verma-100",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003101"
+    },
+    "userId": {
+      "$oid": "660000000000000000001101"
+    },
+    "phone": "+91 9200000101",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2020,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 11",
+    "jobTitle": "Financial Analyst",
+    "experience": 6,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/karan-nair-101",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003102"
+    },
+    "userId": {
+      "$oid": "660000000000000000001102"
+    },
+    "phone": "+91 9200000102",
+    "location": "Delhi, India",
+    "graduationYear": 2021,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 11",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 5,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/sneha-kulkarni-102",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003103"
+    },
+    "userId": {
+      "$oid": "660000000000000000001103"
+    },
+    "phone": "+91 9200000103",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2022,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 11",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 4,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/jay-malhotra-103",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003104"
+    },
+    "userId": {
+      "$oid": "660000000000000000001104"
+    },
+    "phone": "+91 9200000104",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2010,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 11",
+    "jobTitle": "Marketing Lead",
+    "experience": 16,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/aditi-chauhan-104",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003105"
+    },
+    "userId": {
+      "$oid": "660000000000000000001105"
+    },
+    "phone": "+91 9200000105",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2011,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 11",
+    "jobTitle": "DevOps Engineer",
+    "experience": 15,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/manav-bansal-105",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003106"
+    },
+    "userId": {
+      "$oid": "660000000000000000001106"
+    },
+    "phone": "+91 9200000106",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2012,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 11",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 14,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/pooja-saxena-106",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003107"
+    },
+    "userId": {
+      "$oid": "660000000000000000001107"
+    },
+    "phone": "+91 9200000107",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2013,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 11",
+    "jobTitle": "Financial Analyst",
+    "experience": 13,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/dhruv-tiwari-107",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003108"
+    },
+    "userId": {
+      "$oid": "660000000000000000001108"
+    },
+    "phone": "+91 9200000108",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2014,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 11",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 12,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/isha-yadav-108",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003109"
+    },
+    "userId": {
+      "$oid": "660000000000000000001109"
+    },
+    "phone": "+91 9200000109",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2015,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 11",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 11,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/arjun-prajapati-109",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003110"
+    },
+    "userId": {
+      "$oid": "660000000000000000001110"
+    },
+    "phone": "+91 9200000110",
+    "location": "Delhi, India",
+    "graduationYear": 2016,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 11",
+    "jobTitle": "Marketing Lead",
+    "experience": 10,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/simran-shah-110",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003111"
+    },
+    "userId": {
+      "$oid": "660000000000000000001111"
+    },
+    "phone": "+91 9200000111",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2017,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 12",
+    "jobTitle": "DevOps Engineer",
+    "experience": 9,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/vikram-patel-111",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003112"
+    },
+    "userId": {
+      "$oid": "660000000000000000001112"
+    },
+    "phone": "+91 9200000112",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2018,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 12",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 8,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/meera-mehta-112",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003113"
+    },
+    "userId": {
+      "$oid": "660000000000000000001113"
+    },
+    "phone": "+91 9200000113",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2019,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 12",
+    "jobTitle": "Financial Analyst",
+    "experience": 7,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/aarav-desai-113",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003114"
+    },
+    "userId": {
+      "$oid": "660000000000000000001114"
+    },
+    "phone": "+91 9200000114",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2020,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 12",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 6,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/diya-trivedi-114",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003115"
+    },
+    "userId": {
+      "$oid": "660000000000000000001115"
+    },
+    "phone": "+91 9200000115",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2021,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 12",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 5,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/krish-joshi-115",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003116"
+    },
+    "userId": {
+      "$oid": "660000000000000000001116"
+    },
+    "phone": "+91 9200000116",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2022,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 12",
+    "jobTitle": "Marketing Lead",
+    "experience": 4,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/mira-rana-116",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003117"
+    },
+    "userId": {
+      "$oid": "660000000000000000001117"
+    },
+    "phone": "+91 9200000117",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2010,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 12",
+    "jobTitle": "DevOps Engineer",
+    "experience": 16,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/yash-bhatt-117",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003118"
+    },
+    "userId": {
+      "$oid": "660000000000000000001118"
+    },
+    "phone": "+91 9200000118",
+    "location": "Delhi, India",
+    "graduationYear": 2011,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 12",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 15,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/anaya-kapoor-118",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003119"
+    },
+    "userId": {
+      "$oid": "660000000000000000001119"
+    },
+    "phone": "+91 9200000119",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2012,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 12",
+    "jobTitle": "Financial Analyst",
+    "experience": 14,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/nisarg-modi-119",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003120"
+    },
+    "userId": {
+      "$oid": "660000000000000000001120"
+    },
+    "phone": "+91 9200000120",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2013,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 12",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 13,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/riya-verma-120",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003121"
+    },
+    "userId": {
+      "$oid": "660000000000000000001121"
+    },
+    "phone": "+91 9200000121",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2014,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 13",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 12,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/dev-nair-121",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003122"
+    },
+    "userId": {
+      "$oid": "660000000000000000001122"
+    },
+    "phone": "+91 9200000122",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2015,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 13",
+    "jobTitle": "Marketing Lead",
+    "experience": 11,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/kavya-kulkarni-122",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003123"
+    },
+    "userId": {
+      "$oid": "660000000000000000001123"
+    },
+    "phone": "+91 9200000123",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2016,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 13",
+    "jobTitle": "DevOps Engineer",
+    "experience": 10,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/harsh-malhotra-123",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003124"
+    },
+    "userId": {
+      "$oid": "660000000000000000001124"
+    },
+    "phone": "+91 9200000124",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2017,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 13",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 9,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/ishita-chauhan-124",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003125"
+    },
+    "userId": {
+      "$oid": "660000000000000000001125"
+    },
+    "phone": "+91 9200000125",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2018,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 13",
+    "jobTitle": "Financial Analyst",
+    "experience": 8,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/pranav-bansal-125",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003126"
+    },
+    "userId": {
+      "$oid": "660000000000000000001126"
+    },
+    "phone": "+91 9200000126",
+    "location": "Delhi, India",
+    "graduationYear": 2019,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 13",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 7,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/tanvi-saxena-126",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003127"
+    },
+    "userId": {
+      "$oid": "660000000000000000001127"
+    },
+    "phone": "+91 9200000127",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2020,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 13",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 6,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/vivaan-tiwari-127",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003128"
+    },
+    "userId": {
+      "$oid": "660000000000000000001128"
+    },
+    "phone": "+91 9200000128",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2021,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 13",
+    "jobTitle": "Marketing Lead",
+    "experience": 5,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/rohan-yadav-128",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003129"
+    },
+    "userId": {
+      "$oid": "660000000000000000001129"
+    },
+    "phone": "+91 9200000129",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2022,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 13",
+    "jobTitle": "DevOps Engineer",
+    "experience": 4,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/priya-prajapati-129",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003130"
+    },
+    "userId": {
+      "$oid": "660000000000000000001130"
+    },
+    "phone": "+91 9200000130",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2010,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 13",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 16,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/neha-shah-130",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003131"
+    },
+    "userId": {
+      "$oid": "660000000000000000001131"
+    },
+    "phone": "+91 9200000131",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2011,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 14",
+    "jobTitle": "Financial Analyst",
+    "experience": 15,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/karan-patel-131",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003132"
+    },
+    "userId": {
+      "$oid": "660000000000000000001132"
+    },
+    "phone": "+91 9200000132",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2012,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 14",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 14,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/sneha-mehta-132",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003133"
+    },
+    "userId": {
+      "$oid": "660000000000000000001133"
+    },
+    "phone": "+91 9200000133",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2013,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 14",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 13,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/jay-desai-133",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003134"
+    },
+    "userId": {
+      "$oid": "660000000000000000001134"
+    },
+    "phone": "+91 9200000134",
+    "location": "Delhi, India",
+    "graduationYear": 2014,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 14",
+    "jobTitle": "Marketing Lead",
+    "experience": 12,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/aditi-trivedi-134",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003135"
+    },
+    "userId": {
+      "$oid": "660000000000000000001135"
+    },
+    "phone": "+91 9200000135",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2015,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 14",
+    "jobTitle": "DevOps Engineer",
+    "experience": 11,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/manav-joshi-135",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003136"
+    },
+    "userId": {
+      "$oid": "660000000000000000001136"
+    },
+    "phone": "+91 9200000136",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2016,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 14",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 10,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/pooja-rana-136",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003137"
+    },
+    "userId": {
+      "$oid": "660000000000000000001137"
+    },
+    "phone": "+91 9200000137",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2017,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 14",
+    "jobTitle": "Financial Analyst",
+    "experience": 9,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/dhruv-bhatt-137",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003138"
+    },
+    "userId": {
+      "$oid": "660000000000000000001138"
+    },
+    "phone": "+91 9200000138",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2018,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 14",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 8,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/isha-kapoor-138",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003139"
+    },
+    "userId": {
+      "$oid": "660000000000000000001139"
+    },
+    "phone": "+91 9200000139",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2019,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 14",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 7,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/arjun-modi-139",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003140"
+    },
+    "userId": {
+      "$oid": "660000000000000000001140"
+    },
+    "phone": "+91 9200000140",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2020,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 14",
+    "jobTitle": "Marketing Lead",
+    "experience": 6,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/simran-verma-140",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003141"
+    },
+    "userId": {
+      "$oid": "660000000000000000001141"
+    },
+    "phone": "+91 9200000141",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2021,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 15",
+    "jobTitle": "DevOps Engineer",
+    "experience": 5,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/vikram-nair-141",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003142"
+    },
+    "userId": {
+      "$oid": "660000000000000000001142"
+    },
+    "phone": "+91 9200000142",
+    "location": "Delhi, India",
+    "graduationYear": 2022,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 15",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 4,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/meera-kulkarni-142",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003143"
+    },
+    "userId": {
+      "$oid": "660000000000000000001143"
+    },
+    "phone": "+91 9200000143",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2010,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 15",
+    "jobTitle": "Financial Analyst",
+    "experience": 16,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/aarav-malhotra-143",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003144"
+    },
+    "userId": {
+      "$oid": "660000000000000000001144"
+    },
+    "phone": "+91 9200000144",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2011,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 15",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 15,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/diya-chauhan-144",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003145"
+    },
+    "userId": {
+      "$oid": "660000000000000000001145"
+    },
+    "phone": "+91 9200000145",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2012,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 15",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 14,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/krish-bansal-145",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003146"
+    },
+    "userId": {
+      "$oid": "660000000000000000001146"
+    },
+    "phone": "+91 9200000146",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2013,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 15",
+    "jobTitle": "Marketing Lead",
+    "experience": 13,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/mira-saxena-146",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003147"
+    },
+    "userId": {
+      "$oid": "660000000000000000001147"
+    },
+    "phone": "+91 9200000147",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2014,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 15",
+    "jobTitle": "DevOps Engineer",
+    "experience": 12,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/yash-tiwari-147",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003148"
+    },
+    "userId": {
+      "$oid": "660000000000000000001148"
+    },
+    "phone": "+91 9200000148",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2015,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 15",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 11,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/anaya-yadav-148",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003149"
+    },
+    "userId": {
+      "$oid": "660000000000000000001149"
+    },
+    "phone": "+91 9200000149",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2016,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 15",
+    "jobTitle": "Financial Analyst",
+    "experience": 10,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/nisarg-prajapati-149",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003150"
+    },
+    "userId": {
+      "$oid": "660000000000000000001150"
+    },
+    "phone": "+91 9200000150",
+    "location": "Delhi, India",
+    "graduationYear": 2017,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 15",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 9,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/riya-shah-150",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003151"
+    },
+    "userId": {
+      "$oid": "660000000000000000001151"
+    },
+    "phone": "+91 9200000151",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2018,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 16",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 8,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/dev-patel-151",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003152"
+    },
+    "userId": {
+      "$oid": "660000000000000000001152"
+    },
+    "phone": "+91 9200000152",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2019,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 16",
+    "jobTitle": "Marketing Lead",
+    "experience": 7,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/kavya-mehta-152",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003153"
+    },
+    "userId": {
+      "$oid": "660000000000000000001153"
+    },
+    "phone": "+91 9200000153",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2020,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 16",
+    "jobTitle": "DevOps Engineer",
+    "experience": 6,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/harsh-desai-153",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003154"
+    },
+    "userId": {
+      "$oid": "660000000000000000001154"
+    },
+    "phone": "+91 9200000154",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2021,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 16",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 5,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/ishita-trivedi-154",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003155"
+    },
+    "userId": {
+      "$oid": "660000000000000000001155"
+    },
+    "phone": "+91 9200000155",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2022,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 16",
+    "jobTitle": "Financial Analyst",
+    "experience": 4,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/pranav-joshi-155",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003156"
+    },
+    "userId": {
+      "$oid": "660000000000000000001156"
+    },
+    "phone": "+91 9200000156",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2010,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 16",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 16,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/tanvi-rana-156",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003157"
+    },
+    "userId": {
+      "$oid": "660000000000000000001157"
+    },
+    "phone": "+91 9200000157",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2011,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 16",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 15,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/vivaan-bhatt-157",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003158"
+    },
+    "userId": {
+      "$oid": "660000000000000000001158"
+    },
+    "phone": "+91 9200000158",
+    "location": "Delhi, India",
+    "graduationYear": 2012,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 16",
+    "jobTitle": "Marketing Lead",
+    "experience": 14,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/rohan-kapoor-158",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003159"
+    },
+    "userId": {
+      "$oid": "660000000000000000001159"
+    },
+    "phone": "+91 9200000159",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2013,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 16",
+    "jobTitle": "DevOps Engineer",
+    "experience": 13,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/priya-modi-159",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003160"
+    },
+    "userId": {
+      "$oid": "660000000000000000001160"
+    },
+    "phone": "+91 9200000160",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2014,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 16",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 12,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/neha-verma-160",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003161"
+    },
+    "userId": {
+      "$oid": "660000000000000000001161"
+    },
+    "phone": "+91 9200000161",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2015,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 17",
+    "jobTitle": "Financial Analyst",
+    "experience": 11,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/karan-nair-161",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003162"
+    },
+    "userId": {
+      "$oid": "660000000000000000001162"
+    },
+    "phone": "+91 9200000162",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2016,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 17",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 10,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/sneha-kulkarni-162",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003163"
+    },
+    "userId": {
+      "$oid": "660000000000000000001163"
+    },
+    "phone": "+91 9200000163",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2017,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 17",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 9,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/jay-malhotra-163",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003164"
+    },
+    "userId": {
+      "$oid": "660000000000000000001164"
+    },
+    "phone": "+91 9200000164",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2018,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 17",
+    "jobTitle": "Marketing Lead",
+    "experience": 8,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/aditi-chauhan-164",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003165"
+    },
+    "userId": {
+      "$oid": "660000000000000000001165"
+    },
+    "phone": "+91 9200000165",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2019,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 17",
+    "jobTitle": "DevOps Engineer",
+    "experience": 7,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/manav-bansal-165",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003166"
+    },
+    "userId": {
+      "$oid": "660000000000000000001166"
+    },
+    "phone": "+91 9200000166",
+    "location": "Delhi, India",
+    "graduationYear": 2020,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 17",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 6,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/pooja-saxena-166",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003167"
+    },
+    "userId": {
+      "$oid": "660000000000000000001167"
+    },
+    "phone": "+91 9200000167",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2021,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 17",
+    "jobTitle": "Financial Analyst",
+    "experience": 5,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/dhruv-tiwari-167",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003168"
+    },
+    "userId": {
+      "$oid": "660000000000000000001168"
+    },
+    "phone": "+91 9200000168",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2022,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 17",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 4,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/isha-yadav-168",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003169"
+    },
+    "userId": {
+      "$oid": "660000000000000000001169"
+    },
+    "phone": "+91 9200000169",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2010,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 17",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 16,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/arjun-prajapati-169",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003170"
+    },
+    "userId": {
+      "$oid": "660000000000000000001170"
+    },
+    "phone": "+91 9200000170",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2011,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 17",
+    "jobTitle": "Marketing Lead",
+    "experience": 15,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/simran-shah-170",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003171"
+    },
+    "userId": {
+      "$oid": "660000000000000000001171"
+    },
+    "phone": "+91 9200000171",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2012,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 18",
+    "jobTitle": "DevOps Engineer",
+    "experience": 14,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/vikram-patel-171",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003172"
+    },
+    "userId": {
+      "$oid": "660000000000000000001172"
+    },
+    "phone": "+91 9200000172",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2013,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 18",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 13,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/meera-mehta-172",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003173"
+    },
+    "userId": {
+      "$oid": "660000000000000000001173"
+    },
+    "phone": "+91 9200000173",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2014,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 18",
+    "jobTitle": "Financial Analyst",
+    "experience": 12,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/aarav-desai-173",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003174"
+    },
+    "userId": {
+      "$oid": "660000000000000000001174"
+    },
+    "phone": "+91 9200000174",
+    "location": "Delhi, India",
+    "graduationYear": 2015,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 18",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 11,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/diya-trivedi-174",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003175"
+    },
+    "userId": {
+      "$oid": "660000000000000000001175"
+    },
+    "phone": "+91 9200000175",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2016,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 18",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 10,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/krish-joshi-175",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003176"
+    },
+    "userId": {
+      "$oid": "660000000000000000001176"
+    },
+    "phone": "+91 9200000176",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2017,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 18",
+    "jobTitle": "Marketing Lead",
+    "experience": 9,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/mira-rana-176",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003177"
+    },
+    "userId": {
+      "$oid": "660000000000000000001177"
+    },
+    "phone": "+91 9200000177",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2018,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 18",
+    "jobTitle": "DevOps Engineer",
+    "experience": 8,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/yash-bhatt-177",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003178"
+    },
+    "userId": {
+      "$oid": "660000000000000000001178"
+    },
+    "phone": "+91 9200000178",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2019,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 18",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 7,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/anaya-kapoor-178",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003179"
+    },
+    "userId": {
+      "$oid": "660000000000000000001179"
+    },
+    "phone": "+91 9200000179",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2020,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 18",
+    "jobTitle": "Financial Analyst",
+    "experience": 6,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/nisarg-modi-179",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003180"
+    },
+    "userId": {
+      "$oid": "660000000000000000001180"
+    },
+    "phone": "+91 9200000180",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2021,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 18",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 5,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/riya-verma-180",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003181"
+    },
+    "userId": {
+      "$oid": "660000000000000000001181"
+    },
+    "phone": "+91 9200000181",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2022,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 19",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 4,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/dev-nair-181",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003182"
+    },
+    "userId": {
+      "$oid": "660000000000000000001182"
+    },
+    "phone": "+91 9200000182",
+    "location": "Delhi, India",
+    "graduationYear": 2010,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 19",
+    "jobTitle": "Marketing Lead",
+    "experience": 16,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/kavya-kulkarni-182",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003183"
+    },
+    "userId": {
+      "$oid": "660000000000000000001183"
+    },
+    "phone": "+91 9200000183",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2011,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 19",
+    "jobTitle": "DevOps Engineer",
+    "experience": 15,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/harsh-malhotra-183",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003184"
+    },
+    "userId": {
+      "$oid": "660000000000000000001184"
+    },
+    "phone": "+91 9200000184",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2012,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 19",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 14,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/ishita-chauhan-184",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003185"
+    },
+    "userId": {
+      "$oid": "660000000000000000001185"
+    },
+    "phone": "+91 9200000185",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2013,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 19",
+    "jobTitle": "Financial Analyst",
+    "experience": 13,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/pranav-bansal-185",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003186"
+    },
+    "userId": {
+      "$oid": "660000000000000000001186"
+    },
+    "phone": "+91 9200000186",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2014,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 19",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 12,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/tanvi-saxena-186",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003187"
+    },
+    "userId": {
+      "$oid": "660000000000000000001187"
+    },
+    "phone": "+91 9200000187",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2015,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 19",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 11,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/vivaan-tiwari-187",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003188"
+    },
+    "userId": {
+      "$oid": "660000000000000000001188"
+    },
+    "phone": "+91 9200000188",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2016,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 19",
+    "jobTitle": "Marketing Lead",
+    "experience": 10,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/rohan-yadav-188",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003189"
+    },
+    "userId": {
+      "$oid": "660000000000000000001189"
+    },
+    "phone": "+91 9200000189",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2017,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 19",
+    "jobTitle": "DevOps Engineer",
+    "experience": 9,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/priya-prajapati-189",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003190"
+    },
+    "userId": {
+      "$oid": "660000000000000000001190"
+    },
+    "phone": "+91 9200000190",
+    "location": "Delhi, India",
+    "graduationYear": 2018,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 19",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 8,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/neha-shah-190",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003191"
+    },
+    "userId": {
+      "$oid": "660000000000000000001191"
+    },
+    "phone": "+91 9200000191",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2019,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 20",
+    "jobTitle": "Financial Analyst",
+    "experience": 7,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/karan-patel-191",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003192"
+    },
+    "userId": {
+      "$oid": "660000000000000000001192"
+    },
+    "phone": "+91 9200000192",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2020,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 20",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 6,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/sneha-mehta-192",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003193"
+    },
+    "userId": {
+      "$oid": "660000000000000000001193"
+    },
+    "phone": "+91 9200000193",
+    "location": "Ahmedabad, Gujarat",
+    "graduationYear": 2021,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 20",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 5,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/jay-desai-193",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003194"
+    },
+    "userId": {
+      "$oid": "660000000000000000001194"
+    },
+    "phone": "+91 9200000194",
+    "location": "Bengaluru, Karnataka",
+    "graduationYear": 2022,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 20",
+    "jobTitle": "Marketing Lead",
+    "experience": 4,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/aditi-trivedi-194",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003195"
+    },
+    "userId": {
+      "$oid": "660000000000000000001195"
+    },
+    "phone": "+91 9200000195",
+    "location": "Pune, Maharashtra",
+    "graduationYear": 2010,
+    "degree": "B.E. IT",
+    "department": "Information Technology",
+    "company": "CloudAxis 20",
+    "jobTitle": "DevOps Engineer",
+    "experience": 16,
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "linkedin": "https://linkedin.com/in/manav-joshi-195",
+    "bio": "DevOps professional focused on cloud delivery and automation.",
+    "achievements": [
+      "Reduced deployment time by 60%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003196"
+    },
+    "userId": {
+      "$oid": "660000000000000000001196"
+    },
+    "phone": "+91 9200000196",
+    "location": "Hyderabad, Telangana",
+    "graduationYear": 2011,
+    "degree": "B.Tech Mechanical",
+    "department": "Mechanical",
+    "company": "AutoForge 20",
+    "jobTitle": "Plant Operations Manager",
+    "experience": 15,
+    "skills": [
+      "Operations",
+      "Lean",
+      "Supply Chain"
+    ],
+    "linkedin": "https://linkedin.com/in/pooja-rana-196",
+    "bio": "Helps students understand manufacturing careers and plant operations.",
+    "achievements": [
+      "Improved efficiency by 22%"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003197"
+    },
+    "userId": {
+      "$oid": "660000000000000000001197"
+    },
+    "phone": "+91 9200000197",
+    "location": "Chennai, Tamil Nadu",
+    "graduationYear": 2012,
+    "degree": "B.Com",
+    "department": "Finance",
+    "company": "FinBridge 20",
+    "jobTitle": "Financial Analyst",
+    "experience": 14,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Reporting"
+    ],
+    "linkedin": "https://linkedin.com/in/dhruv-bhatt-197",
+    "bio": "Supports students preparing for finance and analyst roles.",
+    "achievements": [
+      "Built forecasting dashboard for leadership"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003198"
+    },
+    "userId": {
+      "$oid": "660000000000000000001198"
+    },
+    "phone": "+91 9200000198",
+    "location": "Delhi, India",
+    "graduationYear": 2013,
+    "degree": "B.Tech Electronics",
+    "department": "Electronics",
+    "company": "CircuitSphere 20",
+    "jobTitle": "Embedded Systems Engineer",
+    "experience": 13,
+    "skills": [
+      "Embedded Systems",
+      "IoT",
+      "Testing"
+    ],
+    "linkedin": "https://linkedin.com/in/isha-kapoor-198",
+    "bio": "Builds connected devices and mentors students interested in hardware.",
+    "achievements": [
+      "Delivered 4 device firmware releases"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003199"
+    },
+    "userId": {
+      "$oid": "660000000000000000001199"
+    },
+    "phone": "+91 9200000199",
+    "location": "Mumbai, Maharashtra",
+    "graduationYear": 2014,
+    "degree": "B.Tech Computer Science",
+    "department": "Computer Science",
+    "company": "TechNova 20",
+    "jobTitle": "Senior Software Engineer",
+    "experience": 12,
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "System Design"
+    ],
+    "linkedin": "https://linkedin.com/in/arjun-modi-199",
+    "bio": "Full-stack engineer mentoring students on scalable web apps.",
+    "achievements": [
+      "Built internal platform used by 20k users",
+      "Campus mentor"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000000003200"
+    },
+    "userId": {
+      "$oid": "660000000000000000001200"
+    },
+    "phone": "+91 9200000200",
+    "location": "Jaipur, Rajasthan",
+    "graduationYear": 2015,
+    "degree": "MBA Marketing",
+    "department": "Management",
+    "company": "BrandNest 20",
+    "jobTitle": "Marketing Lead",
+    "experience": 11,
+    "skills": [
+      "Brand Strategy",
+      "Growth",
+      "Analytics"
+    ],
+    "linkedin": "https://linkedin.com/in/simran-verma-200",
+    "bio": "Works with growth teams and helps students understand modern marketing.",
+    "achievements": [
+      "Led 3 national campaigns"
+    ],
+    "createdAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    },
+    "updatedAt": {
+      "$date": "2026-03-24T15:49:06.239Z"
+    }
+  }
+]
